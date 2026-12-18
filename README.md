@@ -43,10 +43,12 @@ To check the archive, run `shasum -a 256 ~/Downloads/TypeRight-0.3.0-macOS-arm64
 
 ## Privacy and compatibility
 
+**macOS 27.3 compatibility** · Per-app switching works without full Mac control. If you want a badge beside the text cursor, review [Apple’s app control guide](https://support.apple.com/en-us/149699). Two dedicated test apps confirmed switching between ABC and 2-Set Korean, remembering the last input source, pausing and resuming. In a focus-change test with Luma 1.7.6, the new app kept its selected keyboard. Existing 0.3.0 users do not need to reinstall.
+
 App switching works without Accessibility permission. Optional Accessibility access lets TypeRight query cursor geometry and identify secure fields where supported. The badge falls back to the pointer if the cursor is unavailable. It hides when secure input is detected.
 
 Settings, app identifiers and last-used keyboard IDs stay on your Mac in `~/Library/Application Support/TypeRight/settings.json`. TypeRight does not read or edit typed text, record keystrokes, access the clipboard or upload activity. It switches keyboards and does not correct existing text.
 
-Tested on macOS 27.2.1 with 2-Set Korean and ABC in dedicated test apps. macOS 26, other input methods and individual third-party apps have not been verified end to end. Document-specific keyboard settings can change the input source after you enter an app. TypeRight will not repeatedly force a switch.
+Tested on macOS 27.2.1 and 27.3 with 2-Set Korean and ABC in dedicated test apps. macOS 26, other input methods and individual third-party apps have not been verified end to end. Document-specific keyboard settings can change the input source after you enter an app. TypeRight will not repeatedly force a switch.
 
 To uninstall, turn off **Open TypeRight at login**, quit and remove the app. Keep the settings file to reuse your rules, or move it out of the folder to start fresh. To [report a problem](https://github.com/roypark0520/typeright/issues), include your macOS version, input sources and steps to reproduce. Omit private text and screenshots containing personal information.
