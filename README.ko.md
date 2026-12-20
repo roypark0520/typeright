@@ -1,6 +1,6 @@
 # TypeRight for Mac
 
-[English guide](README.md) · [TypeRight 0.3.0 다운로드](https://github.com/roypark0520/typeright/releases/download/v0.3.0/TypeRight-0.3.0-macOS-arm64.zip) · [릴리스 노트](https://github.com/roypark0520/typeright/releases/tag/v0.3.0)
+[English guide](README.md) · [TypeRight 0.3.0 다운로드](https://github.com/roypark0520/typeright/releases/download/v0.3.0-notarized/TypeRight-0.3.0-macOS-arm64.zip) · [릴리스 노트](https://github.com/roypark0520/typeright/releases/tag/v0.3.0-notarized)
 
 **앱을 바꿀 때 쓸 입력기를 미리 정해 두세요.** 메신저는 한국어로, 스프레드시트는 영어로 시작하고 메일 앱에서는 마지막에 쓴 입력기를 복원할 수 있습니다. 같은 앱에서 직접 바꾼 언어는 다른 앱으로 이동할 때까지 유지됩니다.
 
@@ -12,13 +12,13 @@
 
 ## 설치
 
-1. **[TypeRight-0.3.0-macOS-arm64.zip](https://github.com/roypark0520/typeright/releases/download/v0.3.0/TypeRight-0.3.0-macOS-arm64.zip)**을 받으세요. GitHub가 자동 생성하는 ‘Source code’ 압축 파일에는 설명서와 화면 예시만 들어 있습니다.
+1. **[TypeRight-0.3.0-macOS-arm64.zip](https://github.com/roypark0520/typeright/releases/download/v0.3.0-notarized/TypeRight-0.3.0-macOS-arm64.zip)**을 받으세요. GitHub가 자동 생성하는 ‘Source code’ 압축 파일에는 설명서와 화면 예시만 들어 있습니다.
 2. 압축을 풀고 **TypeRight.app**을 응용 프로그램 폴더로 옮기세요. 업데이트할 때는 기존 앱을 먼저 종료하세요.
 3. 앱을 실행하면 메뉴 막대에 언어 아이콘이 나타납니다. 첫 실행에서는 설정창이 열립니다.
 
-> **첫 실행 안내** · 이 버전은 로컬 임시 서명 빌드입니다. Developer ID 서명과 Apple 공증을 받지 않아 macOS가 실행을 차단할 수 있습니다. [Apple의 보안 안내](https://support.apple.com/ko-kr/guide/mac-help/mh40616/mac)를 확인하고, 출처나 파일을 신뢰할 수 없다면 실행하지 마세요.
+> **첫 실행 안내** · TypeRight 0.3.0은 Developer ID로 서명하고 Apple 공증 티켓을 첨부했습니다. 기존 앱을 종료한 후 응용 프로그램 폴더에서 교체하세요.
 
-파일을 확인하려면 터미널에서 `shasum -a 256 ~/Downloads/TypeRight-0.3.0-macOS-arm64.zip`을 실행한 뒤 결과를 [SHA256SUMS.txt](https://github.com/roypark0520/typeright/releases/download/v0.3.0/SHA256SUMS.txt)와 비교하세요.
+파일을 확인하려면 터미널에서 `shasum -a 256 ~/Downloads/TypeRight-0.3.0-macOS-arm64.zip`을 실행한 뒤 결과를 [SHA256SUMS.txt](https://github.com/roypark0520/typeright/releases/download/v0.3.0-notarized/SHA256SUMS.txt)와 비교하세요.
 
 ## 첫 규칙 만들기
 
