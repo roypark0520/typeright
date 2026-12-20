@@ -1,6 +1,6 @@
 # TypeRight for Mac
 
-[한국어 사용 설명서](README.ko.md) · [Download TypeRight 0.3.0](https://github.com/roypark0520/typeright/releases/download/v0.3.0/TypeRight-0.3.0-macOS-arm64.zip) · [Release notes](https://github.com/roypark0520/typeright/releases/tag/v0.3.0)
+[한국어 사용 설명서](README.ko.md) · [Download TypeRight 0.3.0](https://github.com/roypark0520/typeright/releases/download/v0.3.0-notarized/TypeRight-0.3.0-macOS-arm64.zip) · [Release notes](https://github.com/roypark0520/typeright/releases/tag/v0.3.0-notarized)
 
 **Choose the keyboard each app opens with.** Start a chat in Korean, switch to English in a spreadsheet, and return to the keyboard you last used in Mail. If you switch languages yourself, TypeRight respects your choice until you leave the app.
 
@@ -12,13 +12,13 @@
 
 ## Install
 
-1. Download **[TypeRight-0.3.0-macOS-arm64.zip](https://github.com/roypark0520/typeright/releases/download/v0.3.0/TypeRight-0.3.0-macOS-arm64.zip)**. The archives GitHub labels “Source code” contain the guides and screenshots only.
+1. Download **[TypeRight-0.3.0-macOS-arm64.zip](https://github.com/roypark0520/typeright/releases/download/v0.3.0-notarized/TypeRight-0.3.0-macOS-arm64.zip)**. The archives GitHub labels “Source code” contain the guides and screenshots only.
 2. Unzip the file and move **TypeRight.app** to Applications. If you are updating, quit the previous copy first.
 3. Open TypeRight. Look for the language icon in the menu bar. Settings opens on first launch.
 
-> **First launch** · This build has an ad hoc signature. It has no Developer ID signature or Apple notarization. macOS may block it. Review [Apple’s guidance](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unknown-developer-mh40616/mac) before deciding whether to open it. If you cannot verify the download or trust its origin, do not run it.
+> **First launch** · TypeRight 0.3.0 is signed with Developer ID and notarized by Apple. The notarization ticket is attached to the app. Quit the previous copy before replacing it in Applications.
 
-To check the archive, run `shasum -a 256 ~/Downloads/TypeRight-0.3.0-macOS-arm64.zip` in Terminal and compare the result with [SHA256SUMS.txt](https://github.com/roypark0520/typeright/releases/download/v0.3.0/SHA256SUMS.txt).
+To check the archive, run `shasum -a 256 ~/Downloads/TypeRight-0.3.0-macOS-arm64.zip` in Terminal and compare the result with [SHA256SUMS.txt](https://github.com/roypark0520/typeright/releases/download/v0.3.0-notarized/SHA256SUMS.txt).
 
 ## Set up your first rule
 
