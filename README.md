@@ -6,6 +6,12 @@
 
 **Apple Silicon · macOS 26 or later · English and Korean interface**
 
+## TypeRight in action
+
+[![Animation of the input badge switching from Korean to English as you move from chat to a spreadsheet](media/type-en.gif)](https://github.com/roypark0520/typeright/raw/refs/heads/main/media/type-en.mp4)
+
+[Download the 28-second tour · MP4](https://github.com/roypark0520/typeright/raw/refs/heads/main/media/type-en.mp4)
+
 | Pick your input sources | See the active keyboard |
 |---|---|
 | ![General settings with three menu bar icons and two input sources](images/settings-en.png) | ![Language badge preview, location, duration and colors](images/badge-en.png) |

@@ -6,6 +6,12 @@
 
 **Apple Silicon Mac · macOS 26 이상 · 한국어 및 영어 화면 지원**
 
+## TypeRight 사용 예시
+
+[![메신저에서 스프레드시트로 이동하면 가 배지가 A로 바뀌는 애니메이션](media/type-ko.gif)](https://github.com/roypark0520/typeright/raw/refs/heads/main/media/type-ko.mp4)
+
+[한국어 소개 영상 받기 · MP4, 28초](https://github.com/roypark0520/typeright/raw/refs/heads/main/media/type-ko.mp4)
+
 | 입력기와 메뉴 막대 아이콘 선택 | 언어 배지 위치와 색상 조정 |
 |---|---|
 | ![일반 설정에서 모국어와 영어 입력기 선택](images/settings-ko.png) | ![언어 배지 미리보기와 위치, 시간, 색상 설정](images/badge-ko.png) |
