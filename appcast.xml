@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+<channel>
+  <title>TypeRight</title>
+  <link>https://github.com/roypark0520/typeright/releases</link>
+  <description>Signed updates for TypeRight on Apple Silicon</description>
+  <sparkle:bundleIdentifier>local.roy.TypeRight</sparkle:bundleIdentifier>
+  <item>
+    <title>TypeRight 0.3.1</title>
+    <pubDate>Mon, 21 Dec 2026 22:54:07 GMT</pubDate>
+    <sparkle:version>5</sparkle:version>
+    <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
+    <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+    <description>Check for updates in Settings. Automatic installation is optional. 설정에서 새 버전을 확인하고 자동 설치를 선택할 수 있습니다.</description>
+    <enclosure url="https://github.com/roypark0520/typeright/releases/download/v0.3.1/TypeRight-0.3.1-macOS-arm64.zip" length="1388947" type="application/octet-stream" sparkle:edSignature="q2PETYXew562BcYcd+/fne6KgI/1+DLtjPSerrAXm2b3WsTIU80auRQqBGp741ds9YNJCR4FjFE17Y31n2EZBg=="></enclosure>
+  </item>
+</channel>
+</rss><!-- sparkle-signatures:
+edSignature: /mOudKOPqJ2KpPLUHdyXxPbdrimmoFY+HN1XZ6841si90xDZOj6WjLZNBAYx950XVzo3Wc54kGDb8uqnYGxjDg==
+length: 1408
+-->

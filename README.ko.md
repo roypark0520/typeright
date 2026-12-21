@@ -1,6 +1,8 @@
 # TypeRight for Mac
 
-[English guide](README.md) · [TypeRight 0.3.0 다운로드](https://github.com/roypark0520/typeright/releases/download/v0.3.0-notarized/TypeRight-0.3.0-macOS-arm64.zip) · [릴리스 노트](https://github.com/roypark0520/typeright/releases/tag/v0.3.0-notarized)
+[English guide](README.md) · [TypeRight 0.3.1 다운로드](https://github.com/roypark0520/typeright/releases/download/v0.3.1/TypeRight-0.3.1-macOS-arm64.zip) · [릴리스 노트](https://github.com/roypark0520/typeright/releases/tag/v0.3.1)
+
+**앱 업데이트** · 이번 버전은 한 번 직접 설치해 주세요. 이후 설정 → 업데이트에서 새 버전을 확인하고 설치할 수 있습니다. 앱 실행 중 하루 한 번 GitHub에서 자동으로 확인하며 자동 설치는 직접 켤 수 있습니다.
 
 **앱을 바꿀 때 쓸 입력기를 미리 정해 두세요.** 메신저는 한국어로, 스프레드시트는 영어로 시작하고 메일 앱에서는 마지막에 쓴 입력기를 복원할 수 있습니다. 같은 앱에서 직접 바꾼 언어는 다른 앱으로 이동할 때까지 유지됩니다.
 
@@ -18,13 +20,13 @@
 
 ## 설치
 
-1. **[TypeRight-0.3.0-macOS-arm64.zip](https://github.com/roypark0520/typeright/releases/download/v0.3.0-notarized/TypeRight-0.3.0-macOS-arm64.zip)**을 받으세요. GitHub가 자동 생성하는 ‘Source code’ 압축 파일에는 설명서와 화면 예시만 들어 있습니다.
+1. **[TypeRight-0.3.1-macOS-arm64.zip](https://github.com/roypark0520/typeright/releases/download/v0.3.1/TypeRight-0.3.1-macOS-arm64.zip)**을 받으세요. GitHub가 자동 생성하는 ‘Source code’ 압축 파일에는 설명서와 화면 예시만 들어 있습니다.
 2. 압축을 풀고 **TypeRight.app**을 응용 프로그램 폴더로 옮기세요. 업데이트할 때는 기존 앱을 먼저 종료하세요.
 3. 앱을 실행하면 메뉴 막대에 언어 아이콘이 나타납니다. 첫 실행에서는 설정창이 열립니다.
 
-> **첫 실행 안내** · TypeRight 0.3.0은 Developer ID로 서명하고 Apple 공증 티켓을 첨부했습니다. 기존 앱을 종료한 후 응용 프로그램 폴더에서 교체하세요.
+> **첫 실행 안내** · TypeRight 0.3.1은 Developer ID로 서명하고 Apple 공증 티켓을 첨부했습니다. 기존 앱을 종료한 후 응용 프로그램 폴더에서 교체하세요.
 
-파일을 확인하려면 터미널에서 `shasum -a 256 ~/Downloads/TypeRight-0.3.0-macOS-arm64.zip`을 실행한 뒤 결과를 [SHA256SUMS.txt](https://github.com/roypark0520/typeright/releases/download/v0.3.0-notarized/SHA256SUMS.txt)와 비교하세요.
+파일을 확인하려면 터미널에서 `shasum -a 256 ~/Downloads/TypeRight-0.3.1-macOS-arm64.zip`을 실행한 뒤 결과를 [SHA256SUMS.txt](https://github.com/roypark0520/typeright/releases/download/v0.3.1/SHA256SUMS.txt)와 비교하세요.
 
 ## 첫 규칙 만들기
 
@@ -49,7 +51,7 @@
 
 ## 권한과 검증 범위
 
-**macOS 27.3 호환성 확인** · 앱별 입력기 전환만 쓴다면 전체 Mac 제어 권한을 부여할 필요가 없습니다. 커서 옆 배지가 필요할 때만 [Apple의 앱 제어 권한 안내](https://support.apple.com/ko-kr/149699)를 확인하세요. 전용 시험 앱 두 개로 한글 두벌식과 ABC 전환, 마지막 입력기 기억, 일시 중지와 재개를 검증했습니다. Luma 1.7.6과 함께 시험했을 때 포커스를 옮긴 뒤 새 앱의 입력기가 유지됐습니다. 기존 0.3.0 사용자는 다시 설치할 필요가 없습니다.
+**macOS 27.3 호환성 확인** · 앱별 입력기 전환만 쓴다면 전체 Mac 제어 권한을 부여할 필요가 없습니다. 커서 옆 배지가 필요할 때만 [Apple의 앱 제어 권한 안내](https://support.apple.com/ko-kr/149699)를 확인하세요. 전용 시험 앱 두 개로 한글 두벌식과 ABC 전환, 마지막 입력기 기억, 일시 중지와 재개를 검증했습니다. Luma 1.7.6과 함께 시험했을 때 포커스를 옮긴 뒤 새 앱의 입력기가 유지됐습니다. 기존 0.3.1 사용자는 다시 설치할 필요가 없습니다.
 
 앱별 전환에는 손쉬운 사용 권한이 필요 없습니다. 권한을 허용하면 지원하는 앱에서 커서 좌표와 보안 필드 여부를 조회할 수 있습니다. 커서 좌표를 얻지 못하면 포인터 옆에 표시하고 보안 입력이 감지되면 배지를 숨깁니다.
 

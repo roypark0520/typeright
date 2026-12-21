@@ -1,6 +1,8 @@
 # TypeRight for Mac
 
-[한국어 사용 설명서](README.ko.md) · [Download TypeRight 0.3.0](https://github.com/roypark0520/typeright/releases/download/v0.3.0-notarized/TypeRight-0.3.0-macOS-arm64.zip) · [Release notes](https://github.com/roypark0520/typeright/releases/tag/v0.3.0-notarized)
+[한국어 사용 설명서](README.ko.md) · [Download TypeRight 0.3.1](https://github.com/roypark0520/typeright/releases/download/v0.3.1/TypeRight-0.3.1-macOS-arm64.zip) · [Release notes](https://github.com/roypark0520/typeright/releases/tag/v0.3.1)
+
+**App updates** · Install this version manually once. Then go to Settings → Updates to check for and install signed updates. The app checks GitHub daily while running. Automatic installation is off by default.
 
 **Choose the keyboard each app opens with.** Start a chat in Korean, switch to English in a spreadsheet, and return to the keyboard you last used in Mail. If you switch languages yourself, TypeRight respects your choice until you leave the app.
 
@@ -18,13 +20,13 @@
 
 ## Install
 
-1. Download **[TypeRight-0.3.0-macOS-arm64.zip](https://github.com/roypark0520/typeright/releases/download/v0.3.0-notarized/TypeRight-0.3.0-macOS-arm64.zip)**. The archives GitHub labels “Source code” contain the guides and screenshots only.
+1. Download **[TypeRight-0.3.1-macOS-arm64.zip](https://github.com/roypark0520/typeright/releases/download/v0.3.1/TypeRight-0.3.1-macOS-arm64.zip)**. The archives GitHub labels “Source code” contain the guides and screenshots only.
 2. Unzip the file and move **TypeRight.app** to Applications. If you are updating, quit the previous copy first.
 3. Open TypeRight. Look for the language icon in the menu bar. Settings opens on first launch.
 
-> **First launch** · TypeRight 0.3.0 is signed with Developer ID and notarized by Apple. The notarization ticket is attached to the app. Quit the previous copy before replacing it in Applications.
+> **First launch** · TypeRight 0.3.1 is signed with Developer ID and notarized by Apple. The notarization ticket is attached to the app. Quit the previous copy before replacing it in Applications.
 
-To check the archive, run `shasum -a 256 ~/Downloads/TypeRight-0.3.0-macOS-arm64.zip` in Terminal and compare the result with [SHA256SUMS.txt](https://github.com/roypark0520/typeright/releases/download/v0.3.0-notarized/SHA256SUMS.txt).
+To check the archive, run `shasum -a 256 ~/Downloads/TypeRight-0.3.1-macOS-arm64.zip` in Terminal and compare the result with [SHA256SUMS.txt](https://github.com/roypark0520/typeright/releases/download/v0.3.1/SHA256SUMS.txt).
 
 ## Set up your first rule
 
@@ -49,7 +51,7 @@ To check the archive, run `shasum -a 256 ~/Downloads/TypeRight-0.3.0-macOS-arm64
 
 ## Privacy and compatibility
 
-**macOS 27.3 compatibility** · Per-app switching works without full Mac control. If you want a badge beside the text cursor, review [Apple’s app control guide](https://support.apple.com/en-us/149699). Two dedicated test apps confirmed switching between ABC and 2-Set Korean, remembering the last input source, pausing and resuming. In a focus-change test with Luma 1.7.6, the new app kept its selected keyboard. Existing 0.3.0 users do not need to reinstall.
+**macOS 27.3 compatibility** · Per-app switching works without full Mac control. If you want a badge beside the text cursor, review [Apple’s app control guide](https://support.apple.com/en-us/149699). Two dedicated test apps confirmed switching between ABC and 2-Set Korean, remembering the last input source, pausing and resuming. In a focus-change test with Luma 1.7.6, the new app kept its selected keyboard. Existing 0.3.1 users do not need to reinstall.
 
 App switching works without Accessibility permission. Optional Accessibility access lets TypeRight query cursor geometry and identify secure fields where supported. The badge falls back to the pointer if the cursor is unavailable. It hides when secure input is detected.
 
